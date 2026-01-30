@@ -42,8 +42,4 @@ Upper-Half
 Lower-Half
 ![Responsiveness-1](images/image_12_responsive_desing_2.png)
 
-## Some Notes:
-- You will find commented code in this repo.
-- You will find various trial console log statements which you can uncomment try your variations of algorithms.
-
-## Thank You : )
+## Thankyou!
