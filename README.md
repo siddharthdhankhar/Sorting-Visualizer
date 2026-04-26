@@ -14,7 +14,7 @@ you will find website link below and also some snapshots.
 4. Quick Sort
 5. Merge Sort
 
-[Check out the Website here.](https://giriraj191.github.io/sorting_visualizer/)
+[Check out the Website here.](https://siddharthdhankhar.github.io/Sorting-Visualizer/)
 
 Here are some snapshots of the website
 
